@@ -1,0 +1,49 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# App build
+/app/build
+/app/release
+
+# Signing
+*.jks
+*.keystore
+signing.properties
+
+# Google Services (API keys)
+google-services.json
+
+# Environment / Secrets
+.env
+.env.*
+secrets.properties
+apikeys.properties
+
+# IDE
+*.swp
+*~
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Proguard
+/app/proguard-rules-debug.pro
+
+# Kotlin
+*.kotlin_module
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
